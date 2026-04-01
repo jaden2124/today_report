@@ -1,0 +1,19 @@
+{
+  "name": "today-todo-server",
+  "version": "1.0.0",
+  "description": "오늘 할일 관리 API 서버",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.3.2",
+    "helmet": "^8.1.0",
+    "uuid": "^9.0.0"
+  }
+}
